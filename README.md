@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://saqibrkhan.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3D924D&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Saqib+Khan+%F0%9F%91%8B;Full+Stack+Developer;Ecommerce+%C2%B7+Headless+%C2%B7+AI+Automation;I+build+stores+people+buy+from" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3D924D&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Saqib+R+Khan+%F0%9F%91%8B;Full+Stack+Developer;Ecommerce+%C2%B7+Headless+%C2%B7+AI+Automation;I+build+stores+people+buy+from" alt="Typing SVG" />
   </a>
 </p>
 <h3 align="center">Full Stack Developer · Ecommerce, Headless & AI Automation</h3>
